@@ -45,17 +45,17 @@ materias: **Tópicos de Política Pública II** y **Ciencia de Datos Aplicada II
 | Materia | Qué hay | Dónde |
 |---|---|---|
 | Tópicos de Política Pública II | Propuesta, metodología, trabajo final y presentación de 14 láminas | `entregables/01_propuesta/` a `04_final/` y `06_politica_publica/` |
-| Ciencia de Datos Aplicada II | Aplicación web (mapa, resultados, pruebas y un laboratorio que vuelve a estimar Callaway y Sant'Anna en el navegador) y presentación de 10 láminas | `app/` y `entregables/05_ciencia_datos/` |
+| Ciencia de Datos Aplicada II | Aplicación web (mapa, resultados, pruebas y un laboratorio que vuelve a estimar Callaway y Sant'Anna en el navegador) y presentación de 14 láminas | `app/` y `entregables/05_ciencia_datos/` |
 
 Documentos listos para leer, en `entregables/renderizados/`:
 
 | Archivo | Materia | Qué es |
 |---|---|---|
-| [`trabajo_final.pdf`](entregables/renderizados/trabajo_final.pdf) | PPII | Trabajo final (versión de noviembre; se entrega el 7 de diciembre de 2026) |
+| [`trabajo_final.pdf`](entregables/renderizados/trabajo_final.pdf) | PPII | Trabajo final (versión de noviembre; se entrega el 15 de diciembre de 2026) |
 | [`metodologia.pdf`](entregables/renderizados/metodologia.pdf) | PPII | Descripción de la metodología |
 | [`propuesta_v1_entregada.pdf`](entregables/01_propuesta/propuesta_v1_entregada.pdf) | PPII | Propuesta |
 | [`presentacion_ppii.pdf`](entregables/renderizados/presentacion_ppii.pdf) (y `.pptx`) | PPII | Presentación de 12 minutos con notas del presentador, tal como se dio el 17 de noviembre; el trabajo final incorpora los comentarios de esa sesión (acceso al cobro y una lectura más fina del DENUE) |
-| [`presentacion_cdaii.pdf`](entregables/renderizados/presentacion_cdaii.pdf) (y `.pptx`) | CDA II | Presentación de la aplicación |
+| [`presentacion_cdaii.pdf`](entregables/renderizados/presentacion_cdaii.pdf) (y `.pptx`) | CDA II | Presentación final: pregunta, canalización de datos, resultados y app |
 
 Los PDF y los `.pptx` se generan desde las fuentes del repositorio (`make entregables`,
 `make presentacion-ppii`, `make presentacion-cdaii`).

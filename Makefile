@@ -152,8 +152,9 @@ entregables:
 	cd entregables/04_final && $(QUARTO) render trabajo_final.qmd
 	cd entregables/03_presentacion && $(QUARTO) render presentacion.qmd
 
-# Presentación de Ciencia de Datos Aplicada II (.pptx para Google Slides): figuras en la paleta del
-# deck y cifras desde outputs/ (sin estimar); `npm install` solo la primera vez.
+# Presentación de Ciencia de Datos Aplicada II (.pptx para Google Slides, 14 láminas + respaldo):
+# reutiliza las figuras de PPII y agrega las suyas; cifras desde outputs/ (sin estimar). El PDF de
+# revisión se hace a mano con LibreOffice (entregables/05_ciencia_datos/README.md).
 presentacion-cdaii:
 	$(PY) entregables/05_ciencia_datos/figuras.py
 	[ -d entregables/05_ciencia_datos/node_modules ] || npm ci --prefix entregables/05_ciencia_datos
