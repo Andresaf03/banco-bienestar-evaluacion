@@ -169,7 +169,7 @@ EFECTOS = [
     ),
 ]
 
-# Lectura del proyecto que la regla mecánica no captura (CLAUDE.md §5.bis, diseños alternativos).
+# Lectura del proyecto que la regla mecánica no captura (docs/decisiones.md, diseños alternativos).
 NOTAS = {
     "DENUE": "El padrón crece cerca de las sucursales en la actualización de 2024. "
     "Las pruebas no permiten distinguir entre el gasto de los programas y cambios de medición.",

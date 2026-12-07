@@ -1,4 +1,4 @@
-# Presentación para Tópicos de Política Pública II
+# Presentación para Tópicos de Políticas Públicas II
 
 Deck de 14 láminas para 12 minutos (más 4 de respaldo después de "Gracias") sobre el proyecto:
 política, pregunta y mérito, historia causal, datos, estrategia, resultados, uso de las cuentas,

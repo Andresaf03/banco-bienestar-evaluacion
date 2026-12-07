@@ -426,7 +426,7 @@ fase3:
 
 # ---------------------------------------------------------------- fase 4 (preregistro 2026-10-14)
 # Efectos fijos, grupo de control y covariables, derrames, bancarización y uso. Detalle en
-# docs/decisiones.md; plan en docs/contexto/plan_fase4.md. No toca la especificación principal.
+# docs/decisiones.md. No toca la especificación principal.
 fase4:
   # Regionalización del Reporte sobre las Economías Regionales de Banxico (abr–jun 2018, nota 1).
   regiones_banxico:

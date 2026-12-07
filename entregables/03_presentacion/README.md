@@ -1,6 +1,7 @@
-# Entrega 3: presentación
+# Entrega 3: presentación (primera versión)
 
-Formato (P-13, cerrada el 2026-10-02): **Quarto → reveal.js**, un solo HTML autocontenido
+La presentación que se dio está en `entregables/06_politica_publica/`. Esta es la versión anterior,
+en **Quarto → reveal.js**, un solo HTML autocontenido
 (`embed-resources`), que se abre sin internet en cualquier navegador. Fuente: `presentacion.qmd`.
 
 ```bash

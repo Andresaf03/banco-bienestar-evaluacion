@@ -54,7 +54,7 @@ versionan; `make` corre `npm ci` la primera vez.
 | 14 | Conclusiones | 40 | 75 |
 | | **Total** | **655 (10:55)** | **1,226** |
 
-Respaldo (no cuenta en el tiempo; base: `docs/contexto/preguntas_defensa.md`): otros resultados
+Respaldo (no cuenta en el tiempo): otros resultados
 financieros, ¿por qué no TWFE?, emparejamiento y balance, ¿falta de potencia?, ¿gasto o medición?,
 ¿programas o conveniencia?, preguntas de evaluación, desierto bancario y más allá de la banca.
 

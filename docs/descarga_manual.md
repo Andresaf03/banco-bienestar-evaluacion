@@ -9,7 +9,7 @@ descarga automática y, si falla, registra la copia manual en `data/raw/MANIFEST
 "descarga manual desde navegador".
 
 Estado actual: las 7 copias manuales ya están en `data/manual/` y registradas en el manifiesto
-(hechas el 2026-09-15 desde el navegador integrado de Claude Desktop). Estas instrucciones son para
+(hechas el 2026-09-15 desde un navegador). Estas instrucciones son para
 reproducirlas o actualizarlas.
 
 ## 1. Banco del Bienestar — Directorio de sucursales (`babien`)
@@ -61,8 +61,8 @@ Luego `make descargar-conapo_proyecciones`.
   sección "Metodología 2015-2025", enlace "2015 - 2025 (Fuero Común - Delitos). Incidencia
   delictiva municipal". Lleva al OneDrive del SESNSP (`sspcgob-my.sharepoint.com`, enlace anónimo).
 - **Por qué es manual:** SharePoint solo entrega el archivo con la cookie de invitado que da su
-  visor web; un cliente sin ella recibe 403. El visor del navegador integrado de la sesión aborta la
-  descarga, así que el 2026-10-11, con autorización del equipo, se usó el mismo enlace con
+  visor web; un cliente sin ella recibe 403. El navegador aborta la descarga,
+  así que el 2026-10-11, con autorización del equipo, se usó el mismo enlace con
   `&download=1` y la cookie de invitado de esa visita. Fue una sola vez; no está en el pipeline
   automático.
 - **Archivo:** `data/manual/sesnsp/Municipal-Delitos-2015-2025_ago2026.zip` (132,308,218 bytes;

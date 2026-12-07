@@ -11,21 +11,30 @@
 set -euo pipefail
 
 REPO="${REPO:-Andresaf03/banco-bienestar-evaluacion}"
-DESCRIPCION="¿Atrajo o desplazó? Evaluación causal del Banco del Bienestar sobre la banca privada en los municipios (ITAM, Tópicos de Política Pública II y Ciencia de Datos Aplicada II)"
+DESCRIPCION="¿Atrajo o desplazó? Evaluación causal del Banco del Bienestar sobre la banca privada en los municipios (ITAM, Tópicos de Políticas Públicas II y Ciencia de Datos Aplicada II)"
 PAGINA="https://andresaf03.github.io/banco-bienestar/"
 TEMAS="difference-in-differences,causal-inference,financial-inclusion,mexico,public-policy,r,python"
 GIT="${GIT:-/Library/Developer/CommandLineTools/usr/bin/git}"
 [ -x "$GIT" ] || GIT=git
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 
-PRIVADOS=(CLAUDE.md REVISAR.md)
+# Las notas internas del equipo se quedan en el proyecto. Su lista (una ruta por línea; # comenta)
+# vive fuera de lo versionado, en .git/info/privados: sin ella no se publica nada.
+LISTA_PRIVADOS="${LISTA_PRIVADOS:-$RAIZ/.git/info/privados}"
+[ -s "$LISTA_PRIVADOS" ] || { echo "falta la lista de archivos privados: $LISTA_PRIVADOS" >&2; exit 1; }
+PRIVADOS=()
+while IFS= read -r ruta || [ -n "$ruta" ]; do
+  case "$ruta" in ''|'#'*) ;; *) PRIVADOS+=("$ruta") ;; esac
+done < "$LISTA_PRIVADOS"
+# origen:nombre en entregables/renderizados/. El trabajo final publicado es el entregado, exportado a
+# PDF del documento de Google del equipo; el de Quarto (`make entregables`) tiene el mismo contenido.
 RENDERIZADOS=(
-  entregables/04_final/trabajo_final.pdf
-  entregables/02_metodologia/metodologia.pdf
-  entregables/06_politica_publica/presentacion_ppii.pdf
-  entregables/06_politica_publica/presentacion_ppii.pptx
-  entregables/05_ciencia_datos/presentacion_cdaii.pdf
-  entregables/05_ciencia_datos/presentacion_cdaii.pptx
+  entregables/04_final/trabajo_final_entregado.pdf:trabajo_final.pdf
+  entregables/02_metodologia/metodologia.pdf:metodologia.pdf
+  entregables/06_politica_publica/presentacion_ppii.pdf:presentacion_ppii.pdf
+  entregables/06_politica_publica/presentacion_ppii.pptx:presentacion_ppii.pptx
+  entregables/05_ciencia_datos/presentacion_cdaii.pdf:presentacion_cdaii.pdf
+  entregables/05_ciencia_datos/presentacion_cdaii.pptx:presentacion_cdaii.pptx
 )
 # Correos de terceros que sí pueden aparecer (mantenedores de paquetes en los lockfiles).
 EXCLUIR_CORREOS=(--exclude=renv.lock --exclude=package-lock.json)
@@ -42,10 +51,11 @@ fi
 # 1. Foto de HEAD sin lo privado, más los renderizados.
 mkdir -p "$FOTO/entregables/renderizados"
 "$GIT" -C "$RAIZ" archive "${REF:-HEAD}" | tar -x -C "$FOTO"  # REF: otro commit o árbol, para probar
-for f in "${PRIVADOS[@]}"; do rm -f "$FOTO/$f"; done
-for f in "${RENDERIZADOS[@]}"; do
-  [ -f "$RAIZ/$f" ] || { echo "falta $f: genéralo con make antes de publicar" >&2; exit 1; }
-  cp "$RAIZ/$f" "$FOTO/entregables/renderizados/"
+for f in "${PRIVADOS[@]}"; do rm -rf "${FOTO:?}/$f"; done
+for par in "${RENDERIZADOS[@]}"; do
+  origen="${par%%:*}"
+  [ -f "$RAIZ/$origen" ] || { echo "falta $origen: genéralo (o expórtalo) antes de publicar" >&2; exit 1; }
+  cp "$RAIZ/$origen" "$FOTO/entregables/renderizados/${par##*:}"
 done
 
 # 2. Revisión: si algo aparece, no se sube.
@@ -81,11 +91,9 @@ echo "revisión limpia: $(find "$FOTO" -type f | wc -l | tr -d ' ') archivos, $(
 
 if [ "${SOLO_REVISAR:-0}" = 1 ]; then echo "foto en $FOTO (sin subir)"; exit 0; fi
 
-# 3. Crear el repositorio si no existe y reemplazar su contenido por la foto.
-if ! gh repo view "$REPO" >/dev/null 2>&1; then
-  gh repo create "$REPO" --public --description "$DESCRIPCION" --homepage "$PAGINA"
-  gh repo edit "$REPO" --add-topic "$TEMAS"
-fi
+# 3. Crear el repositorio si no existe, alinear su ficha y reemplazar su contenido por la foto.
+gh repo view "$REPO" >/dev/null 2>&1 || gh repo create "$REPO" --public
+gh repo edit "$REPO" --description "$DESCRIPCION" --homepage "$PAGINA" --add-topic "$TEMAS"
 gh repo clone "$REPO" "$CLON" -- --quiet
 if "$GIT" -C "$CLON" rev-parse -q --verify HEAD >/dev/null; then
   NUEVO=0

@@ -1,6 +1,5 @@
 # 13_fase4.R — Fase 4: efectos fijos, grupo de control y covariables, validez del nulo,
-# bancarización y uso. Preregistro y adenda de datos en docs/decisiones.md (2026-10-14); plan en
-# docs/contexto/plan_fase4.md.
+# bancarización y uso. Preregistro y adenda de datos en docs/decisiones.md (2026-10-14).
 #
 # Uso:
 #   Rscript analisis/13_fase4.R todo

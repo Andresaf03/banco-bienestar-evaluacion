@@ -46,6 +46,8 @@ Thumbs.db
 
 # Entregables renderizados con Quarto (`make entregables` los regenera desde los .qmd)
 entregables/04_final/trabajo_final.pdf
+# Trabajo final entregado, exportado del documento de Google del equipo
+entregables/04_final/trabajo_final_entregado.pdf
 entregables/02_metodologia/metodologia.pdf
 entregables/02_metodologia/metodologia.docx
 entregables/03_presentacion/presentacion.html
@@ -56,7 +58,6 @@ entregables/06_politica_publica/presentacion_ppii.pdf
 entregables/06_politica_publica/node_modules/
 app/node_modules/
 app/dist/
-.claude/
 entregables/**/*_files/
 .quarto/
 

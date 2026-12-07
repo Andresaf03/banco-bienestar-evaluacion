@@ -1,6 +1,6 @@
 ---
 title: "¿Atrajo o desplazó? La expansión del Banco del Bienestar, la banca privada y la actividad económica local en México"
-subtitle: "Trabajo final · Tópicos de Política Pública II · ITAM"
+subtitle: "Trabajo final · Tópicos de Políticas Públicas II · ITAM"
 author:
   - Andrés Álvarez
   - Fernando Barba
@@ -58,8 +58,7 @@ los municipios que recibieron una no tenían banca múltiple. Pero el banco apen
 múltiple en los mismos municipios. ¿Qué le pasa a la banca privada cuando llega una red pública que
 abre cuentas pero no presta?
 
-La expansión es parte del Plan Nacional de Desarrollo 2019–2024, que convirtió al Banco del Ahorro
-Nacional y Servicios Financieros (Bansefi) en el Banco del Bienestar. La Secretaría de la Defensa
+La Secretaría de la Defensa
 Nacional (SEDENA) construyó las sucursales: al cierre de 2022 había 1,873 terminadas, pero solo 922
 en operación, según la Auditoría Superior de la Federación (ASF 2023).
 
@@ -70,7 +69,7 @@ resultado principal son las sucursales privadas por cada 10 mil adultos, y la hi
 no cambian. Como pregunta complementaria, estudiamos si cambió la actividad económica del lugar.
 
 La dirección del efecto no es obvia, y depende de una cadena cuyos eslabones se pueden medir. El
-banco abre cuentas; por ellas paga los programas sociales, su función principal (ASF 2023); el cobro
+banco abre cuentas; a través de ellas se pagan los programas sociales, su función principal (ASF 2023); el cobro
 se acerca a los hogares y, con él, puede acercarse el gasto. Una sucursal pública **atrae** a la
 banca privada solo si esas cuentas se vuelven demanda de servicios que el banco no ofrece —crédito,
 ahorro, pagos—, y la **desplaza** si compite por los mismos clientes. Como las cuentas del propio
@@ -81,21 +80,15 @@ tratamiento fechado en el primer trimestre con una sucursal **en operación** se
 de Inclusión Financiera (BDIF) de la Comisión Nacional Bancaria y de Valores (CNBV). La muestra, la ventana, la especificación principal, las
 familias de pruebas múltiples y el umbral de equivalencia se preregistraron antes de la corrida
 final (`docs/decisiones.md`), y un apéndice muestra qué pasa al cambiar cada decisión discrecional.
-Encontramos cinco cosas:
 
-1. **Primera etapa fuerte.** Donde abrió, el banco sumó unas 3,284 tarjetas de débito propias por
-   cada 10 mil adultos, con tendencias previas planas.
-2. **Más cerca, no necesariamente más.** Los adultos mayores quedaron, en promedio, a 2.9 km de una
-   sucursal del banco (9.5 km en 2019), y 9 de cada 10 beneficiarios tienen una cuenta para
-   recibirlos. Con datos públicos no podemos saber si llegaron más programas.
-3. **Nulo informativo en la banca privada.** Las sucursales privadas cambian +0.7% (intervalo al 90%
-   dentro de ±2.4%; con otros grupos de control, entre −1.9% y +2.3%), y la captación y el crédito
-   privados, −0.2% y −0.1%.
-4. **Un aumento del padrón que no sabemos atribuir.** El Directorio Estadístico Nacional de
-   Unidades Económicas (DENUE) registra cerca de 10% más establecimientos, más del 90% a menos de
-   3 km de la sucursal; pero no se concentra en el comercio, no tiene dosis y no aparece en los
-   Censos Económicos ni en las encuestas de hogares.
-5. **Sin heterogeneidad financiera por desierto bancario**, la segunda pregunta de la propuesta.
+Encontramos que el banco bancarizó donde abrió (unas 3,284 tarjetas de débito propias por 10 mil
+adultos, con tendencias previas planas) y acercó el cobro de los programas: los adultos mayores
+quedaron, en promedio, a 2.9 km de una sucursal, contra 9.5 km en 2019; con datos públicos no
+podemos saber si llegaron más programas. Las sucursales privadas no cambian —descartamos efectos
+mayores a ±5%— y la captación y el crédito privados tampoco. El Directorio Estadístico Nacional de
+Unidades Económicas (DENUE) registra cerca de 10% más establecimientos junto a la sucursal, pero no
+podemos atribuirlo al gasto de los programas. No hay diferencias financieras por desierto bancario,
+la segunda pregunta de la propuesta.
 
 Hasta donde sabemos, esta es la primera evaluación causal del plan con datos de todos los
 municipios. Frente a Brasil, donde la banca pública sí prestó (Fonseca y Matray 2024), estudiamos una
@@ -106,9 +99,9 @@ años.
 # Contexto institucional
 
 El Banco del Bienestar es el último eslabón de una línea larga: el Patronato del Ahorro Nacional
-(Pahnal, 1949) se convirtió en Bansefi en 2001, y Bansefi en Banco del Bienestar en 2019. Aportela
+(Pahnal, 1949) se convirtió en el Banco del Ahorro Nacional y Servicios Financieros (Bansefi) en 2001, y Bansefi en Banco del Bienestar en 2019. Aportela
 (1999) encuentra que la expansión de Pahnal en 1993 aumentó de 3 a 5 puntos la tasa de ahorro de los hogares
-de bajos ingresos. La expansión reciente tuvo tres rasgos que condicionan el diseño. La **ubicación
+de bajos ingresos. La **ubicación
 no fue aleatoria**: un acuerdo presidencial de 2020 destinó inmuebles federales y el gobierno definió
 zonas prioritarias (ASF 2023), sin un criterio de focalización identificable, según el Instituto Mexicano para la Competitividad
 (IMCO 2022).
@@ -133,11 +126,11 @@ y Abraham (2021), Borusyak et al. (2024), Wooldridge (2021) y las diferencias en
 apiladas (Cengiz et al. 2019; Wing et al. 2024); la sensibilidad sigue a Rambachan y Roth (2023), y
 las pruebas múltiples a Romano y Wolf (2005) y Benjamini y Hochberg (1995).
 
-# Datos
+# Variables y datos
 
-**Tratamiento.** La BDIF (2016T1–2025T4, municipal y trimestral) reporta sucursales por tipo de
+**Tratamiento.** La BDIF (CNBV 2025; 2016T1–2025T4, municipal y trimestral) reporta sucursales por tipo de
 institución. Descontamos a Banjército, el otro banco de desarrollo con captación al menudeo, con el
-Portafolio de Información de la CNBV. El tratamiento $G_i$ es el primer trimestre con una sucursal
+Portafolio de Información (CNBV 2026). El tratamiento $G_i$ es el primer trimestre con una sucursal
 del Banco del Bienestar en operación. De 2,456 municipios con límites constantes, 487 ya tenían una
 sucursal heredada en 2019T1 (los excluimos), 1,469 recibieron la primera entre 2019T2 y 2024T4 —casi
 todos entre 2022 y 2024— y 500 no la habían recibido al cierre de 2024. El 86% de los tratados abrió
@@ -145,38 +138,67 @@ una sola sucursal, así que el tratamiento es binario. El panel principal (2019T
 1,457 tratados entre 2022T1 y 2024T1, con al menos 12 trimestres previos, y 500 de comparación;
 salen 8 fechas dudosas por Banjército y 4 aperturas aisladas de 2019–2021.
 
-**Variables de resultado.** Las sucursales se reportan por sector en todo el periodo; contratos, cajeros y
-terminales por sector, solo desde 2022T4. Todo va por 10 mil adultos con un **denominador fijo** de
-2022T4, porque la población adulta de la CNBV cambia de fuente en 2020T4. Antes de abrir, los
-municipios tratados tenían 0.93 sucursales privadas por cada 10 mil adultos, unas 2,600 en total.
-Eran mucho más grandes que los controles (27 mil habitantes contra 4 mil) y tenían banca múltiple
-más a menudo (36% contra 4%; @tbl-descriptivas), por eso la comparación condiciona en covariables.
-Para la actividad económica usamos el DENUE del Instituto Nacional de Estadística y Geografía
-(INEGI; 18 versiones semestrales, por localidad), los Censos Económicos 2004–2024, el empleo formal
-del Instituto Mexicano del Seguro Social (IMSS) y, en los apéndices, encuestas de hogares (Encuesta
+**Variables de resultado.** La variable dependiente **primaria** son las sucursales privadas (banca
+múltiple más EACP) por 10 mil adultos. Las **secundarias** son las sucursales de banca múltiple y de
+EACP por separado y los contratos de captación y de crédito privados; las sucursales y tarjetas del
+propio banco son la primera etapa. Las sucursales se reportan por sector en todo el periodo;
+contratos, cajeros y terminales por sector, solo desde 2022T4. Todo va por 10 mil adultos con un
+**denominador fijo** de 2022T4, porque la población adulta de la CNBV cambia de fuente en 2020T4.
+Antes de abrir, los municipios tratados tenían 0.93 sucursales privadas por cada 10 mil adultos,
+unas 2,600 en total, con mucha dispersión (desviación estándar de 1.52). Eran mucho más grandes que
+los controles (27 mil habitantes contra 4 mil) y tenían banca múltiple más a menudo (36% contra 4%;
+@tbl-descriptivas), por eso la comparación condiciona en covariables. Para la actividad económica,
+también secundaria, usamos el DENUE del Instituto Nacional de Estadística y Geografía (INEGI; 18
+versiones semestrales, por localidad), los Censos Económicos 2004–2024, el empleo formal del
+Instituto Mexicano del Seguro Social (IMSS) y, en los apéndices, encuestas de hogares (Encuesta
 Intercensal y Encuesta Nacional de Ingresos y Gastos de los Hogares, ENIGH). Para el acceso a los
-programas usamos las coordenadas del Censo 2020, la Encuesta Nacional de Inclusión Financiera (ENIF)
-y el Padrón Único de Beneficiarios de la Secretaría de Bienestar.
+programas usamos las coordenadas del Censo 2020, la Encuesta Nacional de Inclusión Financiera
+(ENIF; INEGI y CNBV 2025) y el Padrón Único de Beneficiarios (Secretaría de Bienestar 2026).
 
 **Covariables previas.** Logaritmo de la población 2020, índice de marginación 2020 del Consejo Nacional de
 Población (CONAPO),
 presencia de banca múltiple en 2019T1 y, en el DENUE, logaritmo de los establecimientos en 2016S1.
 
-# Estrategia empírica
+# Diseño empírico
 
-Sea $G_i$ el periodo de la primera sucursal y $Y_{it}$ las sucursales privadas por 10 mil adultos.
-El parámetro básico es el efecto promedio en el periodo $t$ sobre la cohorte que se trata en $g$,
-$$ATT(g,t) = \mathbb{E}\left[Y_{it}(1) - Y_{it}(0) \mid G_i = g\right],$$
-identificado bajo tendencias paralelas condicionales a las covariables previas, con el estimador
-doblemente robusto de Callaway y Sant'Anna (2021) y los municipios **aún no tratados** como
-comparación: los 500 nunca tratados son más pequeños y rurales. Reportamos el efecto global
-(promedio por cohorte ponderado por tamaño) y el estudio de evento. El orden de apertura no fue
-aleatorio respecto de lo observable —los municipios más poblados abrieron 1.4 meses antes por
-desviación estándar—, pero el nivel previo de sucursales privadas no predice la fecha dentro del
-estado (apéndice, @tbl-calendario).
+Sea $i$ un municipio, $t$ un trimestre entre 2019T1 y $\mathcal{T}$ = 2024T4, $G_i$ el trimestre de
+su primera sucursal ($G_i=0$ si no abre antes de 2025) y $Y_{it}$ las sucursales privadas por 10 mil
+adultos; las variables secundarias se estiman igual. En el panel principal (1,457 municipios
+tratados entre 2022T1 y 2024T1 y 500 de comparación), el efecto en el trimestre $t$ sobre la cohorte
+que abre en $g$ es
+
+$$
+\begin{aligned}
+ATT(g,t)={}&\mathbb{E}\big[Y_{it}-Y_{i,g-1}\mid G_i=g\big]\\
+&-\mathbb{E}\Big[\,\mathbb{E}\big[Y_{it}-Y_{i,g-1}\mid X_i,\,C_{it}=1\big]\,\Big|\,G_i=g\Big]
+\end{aligned}
+$$ {#eq-att}
+
+El primer término es el cambio de $Y$ en esa cohorte desde el trimestre previo a abrir ($g-1$); el
+segundo, el cambio que habría tenido sin sucursal según los municipios que en $t$ **aún no abren**
+($C_{it}=1$) y tienen las mismas covariables previas $X_i$; $\mathbb{E}$ es el valor esperado. La
+ecuación identifica el efecto si, condicional en $X_i$, ambos grupos habrían seguido tendencias
+paralelas, y la estimamos con el método doblemente robusto de Callaway y Sant'Anna (2021), que
+combina una regresión de resultado con un puntaje de propensión. Reportamos
+
+$$
+\begin{aligned}
+\theta&=\textstyle\sum_g \Pr(G_i=g\mid G_i\le\mathcal{T})\,\frac{1}{\mathcal{T}-g+1}\sum_{t=g}^{\mathcal{T}}ATT(g,t),\\
+\theta(e)&=\textstyle\sum_g \Pr(G_i=g\mid G_i+e\le\mathcal{T})\,ATT(g,g+e)
+\end{aligned}
+$$ {#eq-agregados}
+
+donde $e$ son los trimestres desde la apertura. $\theta$ promedia cada cohorte sobre sus trimestres
+posteriores y las pondera por tamaño; $\theta(e)$ es el estudio de evento, que con $e<0$ prueba las
+tendencias previas. Hay atracción si $\theta>0$ y desplazamiento si $\theta<0$. La heterogeneidad se
+estima por separado con y sin banca múltiple en 2019T1, por marginación y por tamaño, cada grupo con
+sus propios controles, y las diferencias se ajustan con Benjamini y Hochberg (1995). El orden de
+apertura no fue aleatorio respecto de lo observable, pero el nivel previo de sucursales privadas no
+predice la fecha dentro del estado (apéndice, @tbl-calendario).
 
 **Otros supuestos.** Además de tendencias paralelas condicionales, suponemos que la banca privada no
-reacciona a la obra, visible antes de la apertura (lo probamos con un trimestre de anticipación), y
+reacciona a la obra, visible antes de la apertura (lo probamos con uno y dos trimestres de
+anticipación; @tbl-decisiones y @tbl-preguntas), y
 que la sucursal no afecta a los municipios de comparación (lo probamos en los vecinos; apéndice,
 @tbl-fase4).
 
@@ -190,9 +212,11 @@ previa de las tratadas, un umbral menor que el +7.6% de Bruhn y Love (2014).
 Económicos, en noviembre de 2019 y de 2024 (INEGI 2019, 2024). Entre esas dos actualizaciones casi no
 se mueve: en 2022 cambia el conteo de cerca de 10% de las localidades tratadas por versión, contra 83% en cada actualización
 integral. Por eso su especificación principal es un **diseño entre actualizaciones**: las aperturas
-de 2020 a 2024 forman una cohorte, el estimando es el efecto en la actualización de 2024 y el
-**placebo** es el salto de la de 2019. El control son las localidades sin sucursal a 10 km o más de
-cualquier localidad con sucursal.
+de 2020 a 2024 forman una cohorte, y el estimando es el cambio de los establecimientos por mil
+habitantes entre las actualizaciones de noviembre de 2019 y de 2024 en las 1,106 localidades con
+sucursal, menos el de 21,719 localidades de control con las mismas covariables; el **placebo** es el
+mismo contraste en el salto de la actualización de 2019. Los controles son localidades sin sucursal
+a 10 km o más de cualquier localidad con sucursal.
 
 # Resultados
 
@@ -200,12 +224,13 @@ cualquier localidad con sucursal.
 
 Las sucursales totales saltan de cero a +2 por 10 mil adultos en el trimestre de apertura, con
 previos planos (@fig-evento), y las cuentas del banco suben con claridad (@tbl-primera): con el
-Portafolio de la CNBV, +3,284 tarjetas de débito por 10 mil adultos en las 1,457 tratadas.
+Portafolio de la CNBV, +3,284 tarjetas de débito por 10 mil adultos en las 1,457 tratadas
+(apéndice, @tbl-fase4).
 
 ## Más cerca, no necesariamente más
 
 El banco se propuso asegurar el pago de los programas acercando la dispersión y bajando los tiempos
-y costos de traslado (Banco del Bienestar 2021, Objetivo 3). En acceso lo cumplió
+y costos de traslado (Banco del Bienestar 2021, Objetivo 3). En distancia lo cumplió
 (@tbl-acceso, @fig-acceso). La distancia media de los adultos de 65 años o más a una sucursal del
 banco bajó de 9.5 km en 2019 a 2.9 km en 2024, y la proporción a 10 km o menos subió de 68% a 92%;
 en los municipios de marginación muy alta, de 26% a 78%. Entre quienes reciben apoyos, los que
@@ -214,21 +239,21 @@ retiro en un cajero del banco por beneficiario y bimestre, contra casi ninguno d
 sucursal. Son cifras descriptivas de la red. Si llegaron **más**
 programas no lo podemos responder: el padrón por municipio y periodo solo se publica como listas de
 personas, y la proporción de hogares con programas de la Encuesta Intercensal reprueba la prueba de
-tendencias previas.
+tendencias previas (@tbl-fase2).
 
 ## Actividad financiera privada: ni atracción ni desplazamiento
 
 La primera sucursal del banco no cambió la presencia de la banca privada (@tbl-financiera). Las
 sucursales privadas por 10 mil adultos cambian +0.7% de su media previa (ee 1.0%), así que no
 rechazamos la hipótesis nula, y el intervalo al 90% de esta especificación queda dentro de ±2.4%.
-En los municipios tratados, que suman 28 millones de adultos, eso equivale a unas 60 de sus 2,600
-sucursales privadas; en la discusión explicamos por qué sostenemos ±5%. Banca múltiple,
+En los municipios tratados, esa cota equivale a unas 60 de sus 2,600 sucursales privadas; en la discusión explicamos por qué sostenemos ±5%. Banca múltiple,
 −0.2% (±2.8%); EACP, +1.5% (±4.3%). Los tres son nulos informativos con previos planos y Romano–Wolf
 p ≥ 0.70. La captación y el crédito privados cambian −0.2% y −0.1%; las tarjetas de crédito
 privadas, con una serie larga que reconstruimos, +0.8%, y los corresponsales, −0.4%. El resultado se sostiene con el panel hasta 2025, con
-regresiones de efectos fijos, otros grupos de control, un placebo de fecha, ponderando por
-población y sin derrames a los vecinos (apéndices, @tbl-fase4-estimadores y @tbl-preguntas). Tampoco depende de comparar contra los municipios que
-nunca abren: con otros grupos de control, el centro queda entre −1.9% y +2.3% (@tbl-controles).
+regresiones de efectos fijos, un placebo de fecha, ponderando por población y sin derrames a los
+vecinos (apéndices, @tbl-fase4-estimadores, @tbl-fase4 y @tbl-preguntas), y no depende de comparar
+contra los municipios que nunca abren: con otros grupos de control, el centro queda entre −1.9% y
++2.3% (@tbl-controles).
 La única excepción es el TWFE extendido de Wooldridge con covariables (+6.8%), que se apoya
 justamente en esa comparación.
 
@@ -240,37 +265,39 @@ apilado los previos suben hasta la apertura (Wald previa p < 0.001).
 En el DENUE, las localidades con sucursal muestran 10.4% más establecimientos en la actualización
 de 2024 (@tbl-actividad, @fig-resumen), con micronegocios y empleo estimado en la misma magnitud.
 El placebo de 2019 es pequeño y el efecto aguanta otros radios, un piso de población, errores por
-estado y una muestra emparejada, y es el mismo con controles solo de municipios sin apertura.
+estado y una muestra emparejada (@tbl-decisiones), y es el mismo con controles solo de municipios
+sin apertura, aunque esa variante reprueba la pre-prueba (@tbl-denue-fase6).
 Medido en establecimientos y no en porcentaje, se concentra junto a la sucursal: más del 90% de los
-establecimientos de más está en la localidad con sucursal o a menos de 3 km (93% ponderando por
-población, 98% sin ponderar), y más lejos el efecto no se distingue de cero (@fig-radios).
+establecimientos de más está en la localidad con sucursal o a menos de 3 km, y más lejos el efecto no se distingue de cero (@fig-radios).
 
 Pero no se comporta como gasto de los programas, el canal que preregistramos. No se concentra en
-el comercio, que además ya crecía más antes de abrir; no es mayor donde viven más adultos mayores;
+el comercio, que además ya crecía más antes de abrir; no es mayor donde viven más adultos mayores
+(@tbl-denue-fase6);
 no crece con el tiempo que lleva abierta la sucursal, y no aparece en las unidades económicas de los
 Censos Económicos (−0.9%; se descartan efectos de más de ±4%) ni en las encuestas de hogares
-(apéndice). El intervalo de Rambachan y Roth incluye el cero con $\bar M = 1$. Con la regla fijada
+(@tbl-fase2). El intervalo de Rambachan y Roth incluye el cero con $\bar M = 1$. Con la regla fijada
 antes de estimar, no lo atribuimos al gasto de los programas ni lo descartamos como medición.
 
 ## Heterogeneidad: desierto bancario
 
 En la actividad financiera no hay diferencias entre municipios con y sin banca múltiple previa, ni
 por marginación o tamaño (q ≥ 0.6; @tbl-hetero). En el DENUE el aumento es mayor en los desiertos bancarios (12.3% contra
-5.3%, q = 0.04).
+5.3%, q = 0.04), pero, como el aumento mismo, no lo leemos como mecanismo.
 
 # Discusión
 
 **La cadena se cumple hasta el cobro y se rompe en el uso.** El banco abrió cuentas, acercó el pago
 de los programas, y nueve de cada diez beneficiarios tienen cuenta para cobrar. Pero por cada 100 cuentas nuevas
 hay menos de medio crédito y menos de medio depósito a plazo, y en sus cajeros hay alrededor de un
-retiro por pago bimestral. Sin uso no hay demanda que atraiga a la banca privada, y sin crédito no
+retiro por tarjeta y pago bimestral. Sin uso, difícilmente hay demanda que atraiga a la banca privada, y sin crédito no
 hay canal que transmita la expansión a la actividad real, como sí ocurrió en Brasil, donde la banca
 pública prestó (Fonseca y Matray 2024). La coincidencia está en el lado privado: tampoco hay
-desplazamiento. Acceso no es uso (Dupas et al. 2018).
+desplazamiento. Acceso no es uso (Dupas et al. 2018). Y, a diferencia de Burgess y Pande (2005), el
+efecto financiero tampoco es mayor donde no había banca.
 
 **Limitaciones.** La ubicación no fue aleatoria. Las pre-pruebas, los placebos y la sensibilidad de
-Rambachan y Roth acotan el sesgo, pero no lo eliminan: el nulo aguanta violaciones de tendencias
-paralelas de hasta un cuarto de la mayor previa. En banca múltiple, tres regresiones de efectos fijos
+Rambachan y Roth acotan el sesgo, pero no lo eliminan: con violaciones de tendencias paralelas de
+un cuarto de la mayor previa, el intervalo robusto ya llega a cerca de ±6%. En banca múltiple, tres regresiones de efectos fijos
 dan −2.2% a −2.5%: un desplazamiento, si existe, es menor a 5%. Comparar contra los nunca tratados da
 +1.9% aun con fechas barajadas al azar; por eso sostenemos ±5% y no ±2.4%: un efecto inyectado de
 ±5% se detecta entre 90% y 98% de las veces (apéndice). En EACP la misma deriva es de +2.6%, y solo
@@ -281,18 +308,19 @@ municipio no medimos si llegaron más programas, y la seguridad y el voto quedan
 
 **Implicaciones de política.** Construir sucursales públicas acercó el cobro de los programas,
 sobre todo en los municipios más marginados, a un costo de construcción del orden de 5,800 pesos
-por cada adulto mayor que quedó a 10 km o menos (IMCO 2022; apéndice), pero no profundizó el
-sistema financiero local ni movió la actividad económica de forma atribuible. Si el objetivo es inclusión financiera con efectos
-reales, importa lo que la sucursal ofrece —crédito y ahorro con condiciones atractivas— más que su
-presencia física.
+por cada adulto mayor que quedó a 10 km o menos, sin contar a los demás beneficiarios (IMCO 2022;
+apéndice), pero no profundizó el sistema financiero local ni movió la actividad económica de forma
+atribuible. Si el objetivo es inclusión financiera con efectos reales, importa lo que la sucursal
+ofrece —crédito y ahorro con condiciones atractivas— más que su presencia física. No obstante, sí
+cumplió su objetivo de acercar el pago de los programas sociales.
 
 # Conclusiones
 
 La primera sucursal del Banco del Bienestar abrió cuentas del propio banco y acercó el cobro de los
-programas sociales, pero no atrajo ni desplazó a la banca privada ni a las cooperativas y
-financieras populares: el intervalo al 90% queda dentro de ±5% en sucursales privadas y en todas las
-series financieras principales, y el centro no cambia con otros grupos de control (en EACP, solo por
-calendario, no se descarta un desplazamiento de hasta 7%). En actividad económica, el aumento
+programas sociales, pero no atrajo ni desplazó a la banca privada en más de ±5%: así queda el
+intervalo al 90% en sucursales privadas, en banca múltiple y en la captación y el crédito privados, y
+el centro no cambia con otros grupos de control. En las cooperativas y financieras populares (EACP),
+solo por calendario, no se descarta un desplazamiento de hasta 7%. En actividad económica, el aumento
 de cerca de 10% en el padrón de establecimientos se concentra junto a la sucursal, pero no
 podemos atribuirlo al gasto de los programas. La evaluación deja también una lección metodológica:
 con fuentes que se actualizan por completo cada cinco años, el diseño debe seguir el calendario de
@@ -314,7 +342,7 @@ Aportela, Fernando. 1999. "Effects of Financial Access on Savings by Low-Income 
 
 Arkhangelsky, Dmitry, Susan Athey, David A. Hirshberg, Guido W. Imbens, and Stefan Wager. 2021. "Synthetic Difference-in-Differences." *American Economic Review* 111 (12): 4088–4118.
 
-Auditoría Superior de la Federación. 2023. *Control interno y gobernanza del Banco del Bienestar, S.N.C., I.B.D.* Auditoría combinada de cumplimiento y desempeño 2022-2-06HJO-21-0018-2023, Cuenta Pública 2022.
+Auditoría Superior de la Federación (ASF). 2023. *Control interno y gobernanza del Banco del Bienestar, S.N.C., I.B.D.* Auditoría combinada de cumplimiento y desempeño 2022-2-06HJO-21-0018-2023, Cuenta Pública 2022.
 
 Banco del Bienestar. 2021. *Programa Institucional 2020–2024 del Banco del Bienestar, Sociedad Nacional de Crédito, Institución de Banca de Desarrollo*. Ciudad de México: Diario Oficial de la Federación.
 
@@ -334,9 +362,9 @@ Célerier, Claire, and Adrien Matray. 2019. "Bank-Branch Supply, Financial Inclu
 
 Cengiz, Doruk, Arindrajit Dube, Attila Lindner, and Ben Zipperer. 2019. "The Effect of Minimum Wages on Low-Wage Jobs." *Quarterly Journal of Economics* 134 (3): 1405–54.
 
-Comisión Nacional Bancaria y de Valores. 2025. "Bases de Datos de Inclusión Financiera." Base de datos. https://www.gob.mx/cnbv/acciones-y-programas/bases-de-datos-de-inclusion-financiera.
+Comisión Nacional Bancaria y de Valores (CNBV). 2025. "Bases de Datos de Inclusión Financiera." Base de datos. https://www.gob.mx/cnbv/acciones-y-programas/bases-de-datos-de-inclusion-financiera.
 
-Comisión Nacional Bancaria y de Valores. 2026. "Portafolio de Información: Banca de Desarrollo, información operativa." Base de datos.
+Comisión Nacional Bancaria y de Valores (CNBV). 2026. "Portafolio de Información: Banca de Desarrollo, información operativa." Base de datos.
 
 de Chaisemartin, Clément, and Xavier D'Haultfœuille. 2020. "Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects." *American Economic Review* 110 (9): 2964–96.
 
@@ -346,15 +374,15 @@ Fonseca, Julia, and Adrien Matray. 2024. "Financial Inclusion, Economic Developm
 
 Goodman-Bacon, Andrew. 2021. "Difference-in-Differences with Variation in Treatment Timing." *Journal of Econometrics* 225 (2): 254–77.
 
-Instituto Mexicano para la Competitividad. 2022. *Banco del Bienestar a la deriva*. Ciudad de México: IMCO.
+Instituto Mexicano para la Competitividad (IMCO). 2022. *Banco del Bienestar a la deriva*. Ciudad de México: IMCO.
 
-Instituto Nacional de Estadística y Geografía. 2019. "El INEGI presenta el DENUE Interactivo 11/2019, actualizado con los Censos Económicos 2019." Comunicado de prensa 556/19.
+Instituto Nacional de Estadística y Geografía (INEGI). 2019. "El INEGI presenta el DENUE Interactivo 11/2019, actualizado con los Censos Económicos 2019." Comunicado de prensa 556/19.
 
-Instituto Nacional de Estadística y Geografía. 2024. "DENUE Interactivo 11/2024." Comunicado de prensa.
+Instituto Nacional de Estadística y Geografía (INEGI). 2024. "DENUE Interactivo 11/2024." Comunicado de prensa.
 
-Instituto Nacional de Estadística y Geografía. 2025. *Censos Económicos 2024: Metodología*. Aguascalientes: INEGI.
+Instituto Nacional de Estadística y Geografía (INEGI). 2025. *Censos Económicos 2024: Metodología*. Aguascalientes: INEGI.
 
-Instituto Nacional de Estadística y Geografía and Comisión Nacional Bancaria y de Valores. 2025. "Encuesta Nacional de Inclusión Financiera (ENIF) 2024." Microdatos; ediciones 2021 y 2024.
+Instituto Nacional de Estadística y Geografía (INEGI) and Comisión Nacional Bancaria y de Valores (CNBV). 2025. "Encuesta Nacional de Inclusión Financiera (ENIF) 2024." Microdatos; ediciones 2021 y 2024.
 
 Karlan, Dean, Aishwarya Lakshmi Ratan, and Jonathan Zinman. 2014. "Savings by and for the Poor: A Research Review and Agenda." *Review of Income and Wealth* 60 (1): 36–78.
 
@@ -364,9 +392,9 @@ Rambachan, Ashesh, and Jonathan Roth. 2023. "A More Credible Approach to Paralle
 
 Romano, Joseph P., and Michael Wolf. 2005. "Stepwise Multiple Testing as Formalized Data Snooping." *Econometrica* 73 (4): 1237–82.
 
-Simmons, Joseph P., Leif D. Nelson, and Uri Simonsohn. 2011. "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant." *Psychological Science* 22 (11): 1359–66.
-
 Secretaría de Bienestar. 2026. "Padrón Único de Beneficiarios: consolidado de los programas." Base de datos, corte de octubre de 2026. https://pub.bienestar.gob.mx/pub/agregado.
+
+Simmons, Joseph P., Leif D. Nelson, and Uri Simonsohn. 2011. "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant." *Psychological Science* 22 (11): 1359–66.
 
 Sun, Liyang, and Sarah Abraham. 2021. "Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects." *Journal of Econometrics* 225 (2): 175–99.
 
@@ -523,6 +551,8 @@ DENUE y Censos Económicos (INEGI).
 
 # Apéndice: calendario de aperturas y el aumento del DENUE {.unnumbered}
 
+*Material suplementario: no forma parte del cuerpo; reúne las pruebas de robustez citadas en el texto.*
+
 **¿Qué predice el calendario de aperturas?** Con los aún no tratados como comparación, la identificación descansa en que el orden de apertura no
 responda a la tendencia del resultado. La @tbl-calendario regresa el año de apertura de los 1,457
 municipios tratados sobre las covariables previas estandarizadas y el nivel de sucursales privadas
@@ -595,7 +625,7 @@ presentación del trabajo (@tbl-radios, @tbl-denue-fase6):
   solo de municipios sin apertura. El +5.2% de la variante "municipal" venía de controles cercanos a
   una sucursal, que también ganan.
 - *Placebo de cabeceras (fase 6).* Las 159 cabeceras municipales sin sucursal, tratadas como si
-  hubieran abierto, dan −2.7%, pero con un error estándar de 8.5%: no informa.
+  hubieran abierto, dan −2.7%, pero con un error estándar de 8.6 por mil (8.5% de la media): no informa.
 
 El aumento es, entonces, robusto como hecho estadístico y se concentra junto a la sucursal, pero no se comporta como gasto de los programas: no se concentra en el consumo, no tiene
 dosis por exposición ni por adultos mayores y no aparece en los Censos municipales. La regla que
@@ -1005,7 +1035,9 @@ con las cohortes que se observan esos nueve trimestres. Exploratorio. *Fuente:* 
 
 # Apéndice: reproducibilidad {.unnumbered}
 
-Todo el análisis es reproducible desde el repositorio del proyecto:
+Todo el análisis es reproducible desde el repositorio público del proyecto
+(<https://github.com/Andresaf03/banco-bienestar-evaluacion>), que incluye el código y las tablas de
+resultados; los datos se bajan de las fuentes oficiales:
 
 - `make setup`: entorno de Python (`uv`) y de R (`renv`).
 - `make descargar`, `make limpiar`, `make panel`: datos.
@@ -1016,6 +1048,7 @@ Todo el análisis es reproducible desde el repositorio del proyecto:
   descarga a mano; ver `docs/descarga_manual.md`).
 - `make descargar-fase4` y `make bateria-fase4`: efectos fijos, controles, derrames, bancarización,
   uso y la ENIGH.
+- `make uso`: qué traen las cuentas del banco (exploratorio).
 - `make poder-inyectado` y `Rscript analisis/15_poder_inyectado.R diagnostico` y `calibrado`: el
   efecto inyectado.
 - `make descargar-fase6` y `make bateria-fase6`: acceso al cobro, ENIF y las pruebas del DENUE de

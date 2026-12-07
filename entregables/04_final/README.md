@@ -1,17 +1,12 @@
 # Entrega 4: trabajo final
 
-Formato (P-13, cerrada el 2026-10-02): **Quarto → PDF**. Fuente: `trabajo_final.qmd`.
+- `trabajo_final.qmd`: fuente del trabajo en Quarto. `make entregables` regenera las figuras
+  (`analisis/09_figuras_entregables.R`), las tablas en Markdown (`src/proyecto/utils/entregables.py`
+  → `entregables/_tablas/`) y el PDF.
+- La versión entregada el 15 de diciembre de 2026 se terminó de editar en un documento de Google del
+  equipo, con el mismo contenido; su PDF está en `entregables/renderizados/trabajo_final.pdf`.
+- `resultados_preliminares.md`: reporte completo de la batería principal (`make reporte`), con todas
+  las especificaciones, robustez, HonestDiD, heterogeneidad y balance.
 
-```bash
-make entregables
-```
-
-Regenera las figuras (`analisis/09_figuras_entregables.R`), las tablas en Markdown
-(`src/proyecto/utils/entregables.py` → `entregables/_tablas/`) y renderiza el PDF y la presentación.
-Ninguna cifra de las tablas se copia a mano: salen de `outputs/tablas/`. Las cifras en el texto sí
-están escritas a mano; si la batería cambia, hay que revisarlas contra las tablas.
-
-- `trabajo_final.qmd`: el documento (≈13 páginas con referencias y apéndice).
-- `resultados_preliminares.md`: reporte completo de la batería (`make reporte`), con todas las
-  especificaciones, robustez, HonestDiD, heterogeneidad y balance; sirve de anexo.
-- El PDF renderizado no se versiona (`.gitignore`).
+Las tablas salen de `outputs/tablas/` sin copiarse a mano; las cifras del texto se cotejaron contra
+ellas.

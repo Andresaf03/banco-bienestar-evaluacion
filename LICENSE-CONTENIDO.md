@@ -3,7 +3,7 @@
 © 2026 Andrés Álvarez Flores, Fernando Barba y Luis Islas.
 
 Los textos, figuras, tablas, presentaciones y PDF de este repositorio (`entregables/`, `docs/`,
-`outputs/`, `GUIA.md` y los textos de `app/`) se distribuyen bajo la licencia
+`outputs/` y los textos de `app/`) se distribuyen bajo la licencia
 [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es).
 Puedes copiarlos, redistribuirlos y adaptarlos para cualquier fin, siempre que cites la autoría y
 señales si hiciste cambios. Texto legal:
@@ -19,5 +19,5 @@ y cada fuente conserva sus términos de uso; al reutilizar las tablas, cita tamb
 Cita sugerida:
 
 > Álvarez Flores, Andrés, Fernando Barba y Luis Islas. 2026. "¿Atrajo o desplazó? El Banco del
-> Bienestar y la banca privada en los municipios." Trabajo final, Tópicos de Política Pública II y
+> Bienestar y la banca privada en los municipios." Trabajo final, Tópicos de Políticas Públicas II y
 > Ciencia de Datos Aplicada II, ITAM.

@@ -1,4 +1,4 @@
-// presentacion.js — Deck de Tópicos de Política Pública II (.pptx para importar a Google Slides).
+// presentacion.js — Deck de Tópicos de Políticas Públicas II (.pptx para importar a Google Slides).
 //
 // Uso (desde la raíz del repo, después de figuras.py):
 //   node entregables/06_politica_publica/presentacion.js

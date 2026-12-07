@@ -30,9 +30,9 @@ log = logging.getLogger(__name__)
 P = parametros()
 INICIO, FIN = P["periodo"]["inicio"], P["periodo"]["fin"]
 PERIODOS_PANEL = rango(INICIO, FIN)
-ROJO = "🔴"
-AMARILLO = "🟡"
-VERDE = "🟢"
+ROJO = "[crítico]"
+AMARILLO = "[atención]"
+VERDE = "[ok]"
 
 
 # ----------------------------------------------------------------------------- carga

@@ -160,7 +160,7 @@ presentacion-cdaii:
 	[ -d entregables/05_ciencia_datos/node_modules ] || npm ci --prefix entregables/05_ciencia_datos
 	node entregables/05_ciencia_datos/presentacion.js
 
-# Presentación de Tópicos de Política Pública II (.pptx para Google Slides, 14 láminas + respaldo):
+# Presentación de Tópicos de Políticas Públicas II (.pptx para Google Slides, 14 láminas + respaldo):
 # reutiliza el estilo de CDA II; figuras y cifras desde outputs/ (sin estimar). El PDF de revisión se
 # hace a mano con LibreOffice (entregables/06_politica_publica/README.md).
 presentacion-ppii:
@@ -199,7 +199,7 @@ app-build:
 	npm run build --prefix app
 
 # Foto limpia del proyecto en el repo público Andresaf03/banco-bienestar-evaluacion: sale de HEAD,
-# sin CLAUDE.md ni datos, con los PDF y .pptx renderizados; se detiene si encuentra datos, secretos o
+# sin archivos privados ni datos, con los PDF y .pptx renderizados; se detiene si encuentra datos, secretos o
 # correos. `SOLO_REVISAR=1` la arma y la revisa sin subirla (scripts/publicar_repo.sh).
 publicar-repo:
 	bash scripts/publicar_repo.sh
@@ -246,7 +246,7 @@ fase3:
 
 bateria-fase3: limpiar-fase3 panel-fase3 fase3 entregables
 
-# Fase 4 (preregistro 2026-10-14, docs/decisiones.md; plan en docs/contexto/plan_fase4.md):
+# Fase 4 (preregistro 2026-10-14, docs/decisiones.md):
 # efectos fijos, grupo de control y covariables, validez del nulo, bancarización y uso. Parte de
 # `panel_municipio_trim*` y del Portafolio CNBV; fuera de la maestra, la tabla final y sus familias.
 descargar-fase4:

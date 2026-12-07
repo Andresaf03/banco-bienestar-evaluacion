@@ -184,7 +184,7 @@ enif:
   estado: no_descargada
 
 # ---------------------------------------------------------------- fase 2 (2026-10-07)
-# Fuentes del ranking de docs/contexto/fuentes_panel_candidatas.md; preregistro en docs/decisiones.md.
+# Fuentes nuevas de la fase 2; preregistro en docs/decisiones.md.
 # URLs verificadas el 2026-10-07 en las páginas oficiales (pestañas "Microdatos" y "Datos abiertos").
 
 inegi_eic:

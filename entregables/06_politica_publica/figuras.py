@@ -1,4 +1,4 @@
-"""Figuras y cifras de la presentación de Tópicos de Política Pública II.
+"""Figuras y cifras de la presentación de Tópicos de Políticas Públicas II.
 
 Uso:
     uv run python entregables/06_politica_publica/figuras.py

@@ -4,7 +4,7 @@ Luis Islas
 Tópicos de políticas públicas II
 Jueves 17 de septiembre del 2026
 
-# Propuesta (borrador v1, texto original del equipo)
+# Propuesta (texto de trabajo; la versión entregada es `propuesta_v1_entregada.pdf`)
 
 ## 1. Título
 
@@ -31,4 +31,4 @@ La fuente principal es la Base de Datos de Inclusión Financiera de la Comisión
 
 ## Referencias
 
-Ver `docs/contexto/referencias.md` (29 fuentes, APA 7). Faltan: Portafolio de Información CNBV y Marco Geoestadístico INEGI (ver `propuesta_v1_revision.md`).
+Las referencias completas están en el trabajo final (`entregables/04_final/`).

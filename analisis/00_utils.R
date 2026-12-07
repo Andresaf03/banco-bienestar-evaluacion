@@ -142,8 +142,8 @@ panel_crudo <- function(nombre) {
 #' @param excluir_ambiguas     quita las localidades cuya fecha de apertura no es identificable
 #' @param min_cohorte  descarta cohortes con menos unidades que este umbral: una cohorte de una
 #'   o dos unidades no tiene varianza utilizable y domina los rezagos largos del event study.
-#' @param min_pre  periodos previos con dato que necesita una cohorte para entrar (regla 10 de
-#'   CLAUDE.md): sin ellos el "efecto" confunde el salto de cobertura de la fuente con el
+#' @param min_pre  periodos previos con dato que necesita una cohorte para entrar (regla del
+#'   proyecto): sin ellos el "efecto" confunde el salto de cobertura de la fuente con el
 #'   tratamiento.
 #' @param solo_con_actividad  restringe a localidades con al menos un establecimiento en algún
 #'   periodo. Es una robustez, no la especificación principal: el cero es un dato válido.
@@ -315,7 +315,7 @@ municipios_sin_cierre <- function(desde = PARAMS$periodo$inicio,
 #'
 #' Si el resultado no tiene dato en algún periodo de la muestra, se detiene: un periodo sin dato
 #' para todas las unidades es un cambio de cobertura de la fuente, y hay que declarar la ventana del
-#' resultado en el registro de 06_correr_todo.R (regla 10 de CLAUDE.md), no dejar que el panel
+#' resultado en el registro de 06_correr_todo.R (regla del proyecto), no dejar que el panel
 #' quede desbalanceado en silencio.
 con_resultado <- function(dt, resultado) {
   if (!resultado %in% names(dt)) {
